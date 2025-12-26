@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+                            http://www.google.com/schemas/sitemap-image/1.1
+                            http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+    
+    <!-- Page principale - Plan de formation DWWM 2026 -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+        
+        <!-- Images associées -->
+        <image:image>
+            <image:loc>https://www.mode83.fr/assets/images/og-dwwm-2026.jpg</image:loc>
+            <image:title>Plan de formation Développeur Web &amp; Web Mobile 2026 MODE 83</image:title>
+            <image:caption>Programme complet de la formation DWWM RNCP niveau 5 (Bac+2)</image:caption>
+        </image:image>
+        
+        <image:image>
+            <image:loc>https://www.mode83.fr/images/favicon.png</image:loc>
+            <image:title>Logo MODE 83</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Section Vue d'ensemble -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#vue-ensemble</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Section Timeline -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#timeline</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Section CCP1 - Front-end -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#ccp1</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Section CCP2 - Back-end -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#ccp2</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Section Compétences transverses -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#transverses</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Section Stages -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#stages</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Section Examen final -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#examen</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Section Évolutions de carrière -->
+    <url>
+        <loc>https://www.mode83.fr/plan-formation-dwwm-2026#evolutions</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Document Word téléchargeable -->
+    <url>
+        <loc>https://www.mode83.fr/doc/Plan_Formation_DWWM_9mois_2026.docx</loc>
+        <lastmod>2026-01-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+</urlset>

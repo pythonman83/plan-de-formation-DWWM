@@ -1,0 +1,105 @@
+# robots.txt pour MODE 83 - Plan de Formation DWWM 2026
+# Toutes les permissions accordées aux robots d'exploration
+
+# ============================================
+# RÈGLES POUR TOUS LES ROBOTS
+# ============================================
+
+User-agent: *
+Allow: /
+
+# Autorisation explicite de toutes les ressources
+Allow: /index.html
+Allow: /doc/
+Allow: /images/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+
+# ============================================
+# CRAWL RATE (Optionnel)
+# ============================================
+
+# Pour Google
+# Crawl-delay: 0
+
+# Pour Bing
+# Crawl-delay: 0
+
+# ============================================
+# SITEMAP
+# ============================================
+
+Sitemap: https://www.mode83.fr/sitemap.xml
+
+# ============================================
+# RÈGLES SPÉCIFIQUES PAR ROBOT
+# ============================================
+
+# Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Google Images
+User-agent: Googlebot-Image
+Allow: /
+
+# Google Mobile
+User-agent: Googlebot-Mobile
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+# Yahoo
+User-agent: Slurp
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Baidu (Chine)
+User-agent: Baiduspider
+Allow: /
+
+# Yandex (Russie)
+User-agent: Yandex
+Allow: /
+
+# Facebook
+User-agent: facebookexternalhit
+Allow: /
+
+# Twitter
+User-agent: Twitterbot
+Allow: /
+
+# LinkedIn
+User-agent: LinkedInBot
+Allow: /
+
+# WhatsApp
+User-agent: WhatsApp
+Allow: /
+
+# Pinterest
+User-agent: Pinterest
+Allow: /
+
+# ============================================
+# NOTES IMPORTANTES
+# ============================================
+
+# Ce fichier autorise tous les robots à explorer l'ensemble du site.
+# Aucune restriction n'est appliquée.
+# 
+# Pour bloquer certains contenus à l'avenir, utilisez :
+# Disallow: /chemin-a-bloquer/
+#
+# Dernière mise à jour : 2026-01-01
+# Contact : MODE 83 - Centre de formation au numérique
+# Site : https://www.mode83.fr
